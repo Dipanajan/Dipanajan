@@ -16,7 +16,7 @@ I'm a Computer Science & Engineering student at GNIT, West Bengal, India. I enjo
 
 - Building modern web experiences and digital products.
 - Exploring full-stack development, cybersecurity fundamentals and product design.
-- Currently working on CampusPath and SyllaByte.
+- Currently working on CampusPath, SyllaByte and AKHADA.
 
 ## Featured projects
 
@@ -24,6 +24,7 @@ I'm a Computer Science & Engineering student at GNIT, West Bengal, India. I enjo
 | :--- | :--- | :--- |
 | **CampusPath** | A MERN-stack platform connecting students, recruiters and campus placement administrators. | [Live project ↗](https://campuspath-mern.onrender.com/) |
 | **SyllaByte** | An EdTech prototype for coaching management, classes, student dashboards and assessments. | [Project demo ↗](https://dipanjan-dey-portfolio.netlify.app/projects/syllabyte.html) |
+| **AKHADA** | Gym management MVP for membership, attendance, fee balances and receipts, using a Node.js/Express and MongoDB-ready backend. | [Project details ↗](https://dipanjan-dey-portfolio.netlify.app/#akhada) · Local MVP |
 
 ## Languages & tools
 
